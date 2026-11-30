@@ -14,7 +14,7 @@ public class FirstPageTest extends TestBase {
 
 	@BeforeMethod
 	@Parameters({"platform", "deviceName", "port"})
-	public void initiation(@Optional("Android") String platform, String deviceName, String port) {
+	public void initiation(@Optional("Android") String platform, @Optional("a8b51605") String deviceName, @Optional("4723")String port) {
 		setUp(platform, deviceName, port);
 		formPage = new FormPage();
 	}
