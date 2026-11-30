@@ -1,6 +1,7 @@
 package com.qa.testCases;
 
 import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Optional;
 import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
 
@@ -13,7 +14,7 @@ public class FirstPageTest extends TestBase {
 
 	@BeforeMethod
 	@Parameters({"platform", "deviceName", "port"})
-	public void initiation(String platform, String deviceName, String port) {
+	public void initiation(@Optional("Android") String platform, String deviceName, String port) {
 		setUp(platform, deviceName, port);
 		formPage = new FormPage();
 	}
