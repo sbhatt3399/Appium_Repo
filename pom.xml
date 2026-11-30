@@ -4,6 +4,11 @@
   <artifactId>com.qa.mobileAutomation</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   
+  <properties>
+    <maven.compiler.release>21</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+</properties>
+  
   <dependencies>
   	<!-- Source: https://mvnrepository.com/artifact/io.appium/java-client -->
 		<dependency>
@@ -39,4 +44,16 @@
 		</dependency>
 		
   </dependencies>
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<version>3.13.0</version>
+				<configuration>
+					<release>21</release>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
 </project>
